@@ -1,0 +1,117 @@
+:root {
+    --primary-gold: #c5a059;
+    --dark-bg: #121212;
+    --card-bg: #1e1e1e;
+    --text-white: #ffffff;
+    --input-bg: #2d2d2d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: var(--dark-bg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.form-wrapper {
+    background-color: var(--card-bg);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.7);
+    width: 100%;
+    max-width: 480px;
+    text-align: center;
+    border: 1px solid #333;
+}
+
+/* KANI ANG GI-REVISE NGA LOGO (DAKO NA) */
+.logo-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.logo-container img {
+    width: 250px; /* Gidakoan na nako pag-ayo */
+    height: auto;
+    filter: drop-shadow(0 0 15px rgba(197, 160, 89, 0.4));
+}
+
+h1 {
+    color: var(--text-white);
+    margin-bottom: 30px;
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+.field-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    color: var(--primary-gold);
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+input, select {
+    width: 100%;
+    padding: 14px;
+    background: var(--input-bg);
+    border: 1px solid #444;
+    border-radius: 10px;
+    color: white;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: var(--primary-gold);
+}
+
+.input-row {
+    display: flex;
+    gap: 15px;
+}
+
+.signup-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--primary-gold);
+    border: none;
+    border-radius: 10px;
+    color: #111;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.4s;
+}
+
+.signup-btn:hover {
+    background-color: #e0b86a;
+    transform: scale(1.02);
+}
+
+.footer-text {
+    margin-top: 25px;
+    color: #888;
+}
+
+.footer-text a {
+    color: var(--primary-gold);
+    text-decoration: none;
+    font-weight: bold;
+}

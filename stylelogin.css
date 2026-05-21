@@ -1,0 +1,94 @@
+/* --- PAREHA RA NI SA IMONG REGISTRATION --- */
+body {
+    background-color: #8da9d4; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.form-wrapper {
+    width: 100%;
+    max-width: 400px; /* Medyo mas gamay ang login box para nindot */
+}
+
+h1 {
+    text-align: center;
+    color: #1a2a40;
+    font-weight: 700;
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+.field-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #4b5a76;
+    margin-bottom: 8px;
+}
+
+input {
+    background-color: #ffffff;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 12px 15px;
+    font-size: 15px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.password-wrapper {
+    position: relative;
+}
+
+.eye-icon {
+    position: absolute;
+    right: 15px;
+    top: 38px;
+    color: #99a3ba;
+    cursor: pointer;
+}
+
+.signup-btn {
+    width: 100%;
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.signup-btn:hover {
+    background-color: #0b5ed7;
+}
+
+/* --- BAG-O NGA DUGANG PARA SA LOGIN PAGE --- */
+.footer-text {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #1a2a40;
+}
+
+.footer-text a {
+    color: #0d6efd;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer-text a:hover {
+    text-decoration: underline;
+}
